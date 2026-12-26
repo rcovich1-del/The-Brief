@@ -176,15 +176,23 @@ td.ne{white-space:normal}
 details.allcols{margin:10px 0 4px}
 details.allcols summary{cursor:pointer;font-size:14px;color:var(--blue);padding:6px 0;min-height:32px}
 .subtabs.setg2 button{font-size:13.5px;padding:7px 12px}
+
+.wk-sub{font-size:15px;margin:16px 0 6px;padding-top:10px;border-top:1px solid var(--line)}
+.wk-sub:first-of-type{border-top:0;padding-top:0}
+.wk-line{font-size:14px;margin:6px 0}
+.wk-src{color:var(--dim);font-size:11px}
+.wk-list{margin:6px 0 0;padding-left:18px;font-size:14px}
+.day .wk-none{color:var(--dim);font-size:12.5px;margin:2px 0}
+.ev .wt{color:var(--dim);font-size:11.5px}
 </style>
 </head>
-<body data-page="index.html" data-edition="2026-12-24">
+<body data-page="index.html" data-edition="2026-12-24" data-weekend="true">
 <div class="edu" id="edu-notice">Educational use only, for members of a private trading group. Not investment advice. Options involve risk.</div>
 <div class="wrap">
 <header class="site">
 <h1>The Brief</h1>
-<div class="edition" id="edition">Edition of <time datetime="2026-12-24">Thursday, December 24, 2026</time></div>
-<div class="updated" id="last-updated">Last updated <time datetime="2026-12-24T21:48-06:00">Thursday, December 24, 2026 at 9:48 PM</time> CT</div>
+<div class="edition" id="edition">Weekend edition: week ending <time datetime="2026-12-24">Thursday, December 24, 2026</time></div>
+<div class="updated" id="last-updated">Last updated <time datetime="2026-12-26T11:16-06:00">Saturday, December 26, 2026 at 11:16 AM</time> CT</div>
 </header>
 <nav class="tabs" aria-label="Tabs">
 <a href="index.html" aria-current="page">Daily Brief</a>
@@ -202,10 +210,27 @@ details.allcols summary{cursor:pointer;font-size:14px;color:var(--blue);padding:
 </section>
 <section class="card intro" id="brief-about">
 <h2>Daily Brief</h2>
-<p>The market at the close of Thursday, December 24, 2026. Every number is worked out by code from the source named under it; the short commentary sits in a box at the top of each section. Pick a section with the buttons; each has its own link.</p>
+<p>Weekend edition: the week ending Thursday, December 24, 2026, starting with the week in review and the week ahead; the other sections show the market at the close of Thursday, December 24, 2026. Every number is worked out by code from the source named under it; the short commentary sits in a box at the top of each section. Pick a section with the buttons; each has its own link.</p>
 </section>
-<div class="subtabs" role="tablist" aria-label="Daily Brief sections"><button type="button" role="tab" id="tab-regime" data-group="sec" data-show="regime" aria-controls="regime" aria-selected="true">Regime</button><button type="button" role="tab" id="tab-market" data-group="sec" data-show="market" aria-controls="market" aria-selected="false">Market</button><button type="button" role="tab" id="tab-economy" data-group="sec" data-show="economy" aria-controls="economy" aria-selected="false">Economy</button><button type="button" role="tab" id="tab-earnings" data-group="sec" data-show="earnings" aria-controls="earnings" aria-selected="false">Earnings</button><button type="button" role="tab" id="tab-setups" data-group="sec" data-show="setups" aria-controls="setups" aria-selected="false">Options setups</button></div>
-<section class="card dsec" id="regime" role="tabpanel" aria-labelledby="tab-regime">
+<div class="subtabs" role="tablist" aria-label="Daily Brief sections"><button type="button" role="tab" id="tab-week" data-group="sec" data-show="week" aria-controls="week" aria-selected="true">The week</button><button type="button" role="tab" id="tab-regime" data-group="sec" data-show="regime" aria-controls="regime" aria-selected="false">Regime</button><button type="button" role="tab" id="tab-market" data-group="sec" data-show="market" aria-controls="market" aria-selected="false">Market</button><button type="button" role="tab" id="tab-economy" data-group="sec" data-show="economy" aria-controls="economy" aria-selected="false">Economy</button><button type="button" role="tab" id="tab-earnings" data-group="sec" data-show="earnings" aria-controls="earnings" aria-selected="false">Earnings</button><button type="button" role="tab" id="tab-setups" data-group="sec" data-show="setups" aria-controls="setups" aria-selected="false">Options setups</button></div>
+<section class="card dsec" id="week" role="tabpanel" aria-labelledby="tab-week">
+<h2>Week in review / Week ahead</h2>
+<p class="commentary" id="comm-week"><b>Commentary</b>The week ran from Monday, December 21 to Thursday, December 24, 2026. The S&amp;P 500 regime reading was Risk Off on Monday and Tuesday, Neutral on Wednesday and Risk On on Thursday; the Nasdaq reading was Risk On Monday, Neutral Tuesday and Wednesday, and Risk On Thursday. SPY closed the week at 740.23, up 12.84 (+1.77%) from 727.39 at the close of Friday, December 18. Energy (XLE) was the best sector at +4.06% and Technology (XLK) the worst at -0.27%. The week ahead has no S&amp;P 500 earnings reports. The FOMC minutes of the December 8-9 meeting are scheduled for Wednesday, December 30 at 2:00 PM ET; the market is closed Friday, January 1 for New Year&#x27;s Day.</p><h3 class="wk-sub" id="week-review">Week in review: Monday, December 21, 2026 to Thursday, December 24, 2026</h3>
+<p class="wk-line"><b>Regime reading each day</b> (the same rules as the Regime section):</p>
+<div class="sortbar"><label for="sort-tbl-week-regime">Sort by</label><select id="sort-tbl-week-regime" data-table="tbl-week-regime"><option value="">As shown</option><option value="0:asc">Day (earliest first)</option><option value="0:desc">Day (latest first)</option><option value="1:asc">S&amp;P 500 (A to Z)</option><option value="1:desc">S&amp;P 500 (Z to A)</option><option value="2:asc">Nasdaq (A to Z)</option><option value="2:desc">Nasdaq (Z to A)</option></select></div><div class="table-wrap"><table class="sortable" id="tbl-week-regime" aria-label="Regime reading each day"><thead><tr><th scope="col" data-kind="date"><button type="button">Day</button></th><th scope="col" data-kind="text"><button type="button">S&amp;P 500</button></th><th scope="col" data-kind="text"><button type="button">Nasdaq</button></th></tr></thead><tbody>
+<tr><td class="date" data-label="Day" data-v="2026-12-21"><span>Mon Dec 21</span></td><td data-label="S&amp;P 500">Risk Off</td><td data-label="Nasdaq">Risk On</td></tr>
+<tr><td class="date" data-label="Day" data-v="2026-12-22"><span>Tue Dec 22</span></td><td data-label="S&amp;P 500">Risk Off</td><td data-label="Nasdaq">Neutral</td></tr>
+<tr><td class="date" data-label="Day" data-v="2026-12-23"><span>Wed Dec 23</span></td><td data-label="S&amp;P 500">Neutral</td><td data-label="Nasdaq">Neutral</td></tr>
+<tr><td class="date" data-label="Day" data-v="2026-12-24"><span>Thu Dec 24</span></td><td data-label="S&amp;P 500">Risk On</td><td data-label="Nasdaq">Risk On</td></tr>
+</tbody></table></div><p class="wk-line" id="week-spy"><b>SPY</b> closed the week at 740.23, up 12.84 (+1.77%) from 727.39 at the close of Friday, December 18, 2026.</p>
+<p class="wk-line" id="week-sectors"><b>Best sector for the week:</b> Energy (XLE) +4.06%. <b>Worst:</b> Technology (XLK) -0.27%. Total return, close of Fri Dec 18 to close of Thu Dec 24.</p>
+<p class="wk-line" id="week-sp-link">The finished week for the whole index is on the <a href="sp-500-overview.html">S&amp;P 500 Overview</a> tab.</p>
+<h3 class="wk-sub" id="week-ahead">Week ahead: Monday, December 28, 2026 to Friday, January 1, 2027</h3>
+<div class="wk" id="week-days"><div class="day" data-date="2026-12-28" id="wa-2026-12-28"><h4>Mon Dec 28</h4><h5>Economy and Fed</h5><ul><li class="wk-none">No major releases.</li></ul><h5>S&amp;P 500 earnings (largest first)</h5><ul><li class="wk-none">No S&amp;P 500 reports.</li></ul></div><div class="day" data-date="2026-12-29" id="wa-2026-12-29"><h4>Tue Dec 29</h4><h5>Economy and Fed</h5><ul><li class="wk-none">No major releases.</li></ul><h5>S&amp;P 500 earnings (largest first)</h5><ul><li class="wk-none">No S&amp;P 500 reports.</li></ul></div><div class="day" data-date="2026-12-30" id="wa-2026-12-30"><h4>Wed Dec 30</h4><h5>Economy and Fed</h5><ul><li class="ev" data-kind="release">2:00 PM ET: <b>FOMC minutes</b> <span class="co">(Meeting of December 8-9)</span></li></ul><h5>S&amp;P 500 earnings (largest first)</h5><ul><li class="wk-none">No S&amp;P 500 reports.</li></ul></div><div class="day" data-date="2026-12-31" id="wa-2026-12-31"><h4>Thu Dec 31</h4><h5>Economy and Fed</h5><ul><li class="wk-none">No major releases.</li></ul><h5>S&amp;P 500 earnings (largest first)</h5><ul><li class="wk-none">No S&amp;P 500 reports.</li></ul></div><div class="day" data-date="2027-01-01" id="wa-2027-01-01"><h4>Fri Jan 1</h4><p class="wk-none"><b>Market closed</b> (New Year&#x27;s Day)</p><h5>Economy and Fed</h5><ul><li class="wk-none">No major releases.</li></ul><h5>S&amp;P 500 earnings (largest first)</h5><ul><li class="wk-none">No S&amp;P 500 reports.</li></ul></div></div>
+<p class="wk-line"><b>Dates to know</b></p><ul class="wk-list" id="week-dates"><li>No VIX or crude oil futures expirations and no monthly options expiration in the week ahead.</li></ul>
+<p class="credit" id="week-credit">Regime readings: Data from Barchart, by the Regime section's rules. SPY and sector funds: Alpha Vantage daily closes (sectors: adjusted closes, so the figure includes dividends). Economic releases and the Fed: each agency's own schedule page, as in the Economy section. Earnings: Barchart's S&amp;P 500 earnings screen dates, as in the Earnings calendar; largest first by weight in the S&amp;P 500. Holidays: the NYSE calendar. Expiration dates: the exchanges' published rules.</p>
+</section>
+<section class="card dsec" id="regime" role="tabpanel" aria-labelledby="tab-regime" hidden>
 <h2>Regime: Risk On / Neutral / Risk Off</h2>
 <div class="rcards"><div class="rcard" id="card-spx"><div class="rc-name">S&amp;P 500</div><div class="reading r-on" id="reading-spx">Risk On</div><div class="rc-count" id="count-spx">5 Risk On / 4 Neutral / 0 Risk Off</div><div class="rc-score" id="score-spx">Risk-On score: 78% (5-day average: 56%)</div><div class="rc-score rc-gscore" id="gscore-spx">Group score: 83% (5-day average: 60%)</div></div><div class="rcard" id="card-ndx"><div class="rc-name">Nasdaq</div><div class="reading r-on" id="reading-ndx">Risk On</div><div class="rc-count" id="count-ndx">4 Risk On / 2 Neutral / 2 Risk Off</div><div class="rc-score" id="score-ndx">Risk-On score: 63% (5-day average: 58%)</div><div class="rc-score rc-gscore" id="gscore-ndx">Group score: 67% (5-day average: 62%)</div></div></div>
 <p class="rule" id="regime-rule">Each indicator gets a mark - Risk On, Neutral or Risk Off - from the rules at the bottom of this section. Each index's reading is the mark it has most of; if two marks tie, the more cautious one wins. An indicator that is not available is left out of the count. When the trend marks and the breadth marks point opposite ways (at least 2 of the 3 trend marks Risk On and at least 2 of the 3 breadth marks Risk Off, or the other way round), a short tag under the reading says so: "narrow breadth" or "broad participation".</p>
@@ -429,7 +454,7 @@ details.allcols summary{cursor:pointer;font-size:14px;color:var(--blue);padding:
 </tbody></table></div>
 <p class="note" id="cal-fed-none"><b>Next Fed interest-rate decision:</b> not shown - the Federal Reserve Board pages saved for this edition do not list it yet.</p>
 <ul class="note" id="cal-notes"><li><b>Bureau of Economic Analysis</b>: unavailable for this edition - the Bureau of Economic Analysis site answered, but not with its schedule page. Its releases are not in the table.</li></ul>
-<p class="credit">Release dates and times: each agency's own schedule page (Bureau of Labor Statistics, Bureau of Economic Analysis, Census Bureau, Federal Reserve Board), read on December 24, 2026. Only major releases are listed; Fed speeches and smaller reports are left out. The trade report is a joint BEA and Census release.</p>
+<p class="credit">Release dates and times: each agency's own schedule page (Bureau of Labor Statistics, Bureau of Economic Analysis, Census Bureau, Federal Reserve Board), read on December 26, 2026. Only major releases are listed; Fed speeches and smaller reports are left out. The trade report is a joint BEA and Census release.</p>
 </section>
 <section class="card dsec" id="earnings" role="tabpanel" aria-labelledby="tab-earnings" hidden>
 <h2>Earnings calendar (S&amp;P 500)</h2>
